@@ -333,7 +333,7 @@ export default function Home() {
           <div className={styles.hocvst}>
             <div className={styles.hoc}> HOUSE OF CALIDAD</div>
             <div className={styles.vst}>
-              VISUAL STORY TELLING. TIMELESS IMPACT.
+              PURPOSEFUL . INTENTIONAL . TIMELESS
             </div>
           </div>
         </div>
