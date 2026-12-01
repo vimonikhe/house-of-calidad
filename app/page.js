@@ -34,13 +34,15 @@ export default function Home() {
   return (
     <div className={styles.general}>
       <div className={styles.firstbackground}>
-        <img
-          className={styles.calidadlogo}
-          src="/houseofcalidad.jpg"
-          height="50"
-          width="50"
-          alt="calidadlogo"
-        />
+        <a href="/">
+          <img
+            className={styles.calidadlogo}
+            src="/houseofcalidad.jpg"
+            height="50"
+            width="50"
+            alt="calidadlogo"
+          />
+        </a>
         <div className={styles.menu}>
           <Link href="/" className={styles.home}>
             HOME
@@ -60,13 +62,15 @@ export default function Home() {
         </div>
       </div>
       <div className={styles.firstbackground2}>
-        <img
-          className={styles.calidadlogo}
-          src="/houseofcalidad.jpg"
-          height="50"
-          width="50"
-          alt="calidadlogo"
-        />
+        <a href="/">
+          <img
+            className={styles.calidadlogo}
+            src="/houseofcalidad.jpg"
+            height="50"
+            width="50"
+            alt="calidadlogo"
+          />
+        </a>
         <div className={styles.mobilemenuwrapper}>
           <div
             onClick={() => Setmobilemenu(!mobilemenu)}
@@ -253,46 +257,56 @@ export default function Home() {
                 <div className={styles.realestatetext}>REAL ESTATE</div>
               </div>
             </Link>
-            <div className={styles.fashionwork}>
-              <Shirt
-                className={styles.fashionworkicon}
-                size={40}
-                strokeWidth={1.5}
-              />
-              <div className={styles.fashiontext}>FASHION</div>
-            </div>
-            <div className={styles.productwork}>
-              <Package
-                className={styles.productworkicon}
-                size={40}
-                strokeWidth={1.5}
-              />
-              <div className={styles.producttext}>PRODUCTS</div>
-            </div>
-            <div className={styles.commercialwork}>
-              <Megaphone
-                className={styles.commercialworkicon}
-                size={40}
-                strokeWidth={1.5}
-              />
-              <div className={styles.commercialtext}>COMMERCIAL</div>
-            </div>
-            <div className={styles.eventswork}>
-              <Mic2
-                className={styles.eventworkicon}
-                size={40}
-                strokeWidth={1.5}
-              />
-              <div className={styles.eventtext}>EVENTS</div>
-            </div>
-            <div className={styles.brandfilmwork}>
-              <User
-                className={styles.brandfilmworkicon}
-                size={40}
-                strokeWidth={1.5}
-              />
-              <div className={styles.brandfilmtext}>BRAND FILMS</div>
-            </div>
+            <Link href="/my-works#fashion">
+              <div className={styles.fashionwork}>
+                <Shirt
+                  className={styles.fashionworkicon}
+                  size={40}
+                  strokeWidth={1.5}
+                />
+                <div className={styles.fashiontext}>FASHION</div>
+              </div>
+            </Link>
+            <Link href="/my-works#product">
+              <div className={styles.productwork}>
+                <Package
+                  className={styles.productworkicon}
+                  size={40}
+                  strokeWidth={1.5}
+                />
+                <div className={styles.producttext}>PRODUCTS</div>
+              </div>
+            </Link>
+            <Link href="/my-works#commercial">
+              <div className={styles.commercialwork}>
+                <Megaphone
+                  className={styles.commercialworkicon}
+                  size={40}
+                  strokeWidth={1.5}
+                />
+                <div className={styles.commercialtext}>COMMERCIAL</div>
+              </div>
+            </Link>
+            <Link href="/my-works#events">
+              <div className={styles.eventswork}>
+                <Mic2
+                  className={styles.eventworkicon}
+                  size={40}
+                  strokeWidth={1.5}
+                />
+                <div className={styles.eventtext}>EVENTS</div>
+              </div>
+            </Link>
+            <Link href="/my-works#brandfilm">
+              <div className={styles.brandfilmwork}>
+                <User
+                  className={styles.brandfilmworkicon}
+                  size={40}
+                  strokeWidth={1.5}
+                />
+                <div className={styles.brandfilmtext}>BRAND FILMS</div>
+              </div>
+            </Link>
           </div>
         </div>
         <div className={styles.trustedby}>TRUSTED BY</div>

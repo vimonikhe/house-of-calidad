@@ -34,8 +34,8 @@ html {
   position: relative;
 }
 .mobilemenudropdown {
-  position: absolute;
-  top: 60px;
+  position: fixed;
+  top: 60;
   left: 0;
   right: 0;
   transform: translate(-50%, -50%);

@@ -49,13 +49,15 @@ export default function Home() {
   return (
     <div className={styles.general}>
       <div className={styles.firstbackground}>
-        <img
-          className={styles.calidadlogo}
-          src="/houseofcalidad.jpg"
-          height="50"
-          width="50"
-          alt="calidadlogo"
-        />
+        <a href="/">
+          <img
+            className={styles.calidadlogo}
+            src="/houseofcalidad.jpg"
+            height="50"
+            width="50"
+            alt="calidadlogo"
+          />
+        </a>
         <div className={styles.menu}>
           <Link href="/" className={styles.home}>
             HOME
@@ -75,13 +77,15 @@ export default function Home() {
         </div>
       </div>
       <div className={styles.firstbackground2}>
-        <img
-          className={styles.calidadlogo}
-          src="/houseofcalidad.jpg"
-          height="50"
-          width="50"
-          alt="calidadlogo"
-        />
+        <a href="/">
+          <img
+            className={styles.calidadlogo}
+            src="/houseofcalidad.jpg"
+            height="50"
+            width="50"
+            alt="calidadlogo"
+          />
+        </a>
         <div className={styles.mobilemenuwrapper}>
           <div
             onClick={() => Setmobilemenu(!mobilemenu)}
