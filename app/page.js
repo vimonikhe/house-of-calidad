@@ -125,7 +125,11 @@ export default function Home() {
           )}
         </div>
       </div>
-      <div className={styles.secondbackground}>
+      <div
+        className={styles.secondbackground}
+        onClick={() => Setmobilemenu(false)}
+        onMouseEnter={() => Setmobilemenu(false)}
+      >
         <div className={styles.herosection}>
           <div className={styles.wedont}>
             {"WE  DON'T  JUST  CREATE  CONTENT."}

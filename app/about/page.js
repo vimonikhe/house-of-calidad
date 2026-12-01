@@ -140,7 +140,11 @@ export default function Home() {
           )}
         </div>
       </div>
-      <div className={styles.secondbackground}>
+      <div
+        className={styles.secondbackground}
+        onClick={() => Setmobilemenu(false)}
+        onMouseEnter={() => Setmobilemenu(false)}
+      >
         <div className={styles.herosectionandimage}>
           <div className={styles.herosection}>
             <div className={styles.ourstory}>

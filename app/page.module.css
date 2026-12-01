@@ -19,6 +19,12 @@ html {
   background-color: black;
   width: 100%;
   box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow: visible;
+  z-index: 2000;
 }
 .calidadlogo {
   height: 50px;
