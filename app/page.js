@@ -369,7 +369,7 @@ export default function Home() {
           </div>
           <div id="contact" className={styles.socialmediasection}>
             <Link
-              href="tel:09053389939"
+              href="tel:0916049839"
               target="_blank"
               className={styles.telephonelink}
             >
@@ -380,7 +380,7 @@ export default function Home() {
                   size={30}
                   strokeWidth={1.5}
                 />
-                <div className={styles.telephonetext}>09053389939</div>
+                <div className={styles.telephonetext}>0916049839</div>
               </div>
             </Link>
             <Link
