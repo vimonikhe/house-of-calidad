@@ -64,7 +64,7 @@ export default function Home() {
           <Link href="#realestate" className={styles.workrealestate}>
             REAL ESTATE
           </Link>
-          <Link href="/" className={styles.workcommercial}>
+          <Link href="#commercial" className={styles.workcommercial}>
             COMMERCIAL
           </Link>
           <Link href="/" className={styles.workevents}>
@@ -76,7 +76,7 @@ export default function Home() {
           <Link href="/" className={styles.workproducts}>
             PRODUCTS
           </Link>
-          <Link href="/" className={styles.workfashion}>
+          <Link href="#fashion" className={styles.workfashion}>
             FASHION
           </Link>
         </div>
@@ -117,7 +117,7 @@ export default function Home() {
                 REAL ESTATE
               </a>
               <a
-                href="/"
+                href="#commercial"
                 className={styles.commercial2}
                 onClick={() => Setmobilemenu(false)}
               >
@@ -145,7 +145,7 @@ export default function Home() {
                 PRODUCTS
               </a>
               <a
-                href="/"
+                href="#fashion"
                 className={styles.fashion2}
                 onClick={() => Setmobilemenu(false)}
               >
@@ -182,7 +182,7 @@ export default function Home() {
         <div className={styles.realestateworks} id="realestate">
           REAL ESTATE
         </div>
-        <div className={styles.swiperwrapper}>
+        <div>
           <Swiper
             modules={[Autoplay, Navigation, Pagination]}
             navigation={{ clickable: true }}
@@ -191,6 +191,7 @@ export default function Home() {
             loop={true}
             slidesperview={1}
             spaceBetween={5}
+            className={styles.swiperwrapper}
           >
             <SwiperSlide>
               <div className={styles.sujimotowrapper}>
@@ -335,6 +336,251 @@ export default function Home() {
                 </div>
                 <div className={styles.unicoempireintro}>
                   {" Where vision becomes a reality. "}
+                </div>
+              </div>
+            </SwiperSlide>
+          </Swiper>
+        </div>
+        <div className={styles.commercialworks} id="commercial">
+          COMMERCIAL
+        </div>
+        <div>
+          <Swiper
+            modules={[Autoplay, Navigation, Pagination]}
+            navigation={{ clickable: true }}
+            pagination={{ clickable: true }}
+            autoplay={{ delay: 5000, disableOnInteraction: true }}
+            loop={true}
+            slidesperview={1}
+            spaceBetween={5}
+            className={styles.swiperwrapper}
+          >
+            <SwiperSlide>
+              <div className={styles.wellscafewrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/commercial/wells cafe.jpg"
+                  className={styles.wellscafevideo}
+                >
+                  <source
+                    src="https://res.cloudinary.com/dmhvi3mwp/video/upload/v1785416087/wells_cafe_atwccr.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.wellscafeheading}>WELLS CAFE</div>
+                <div className={styles.wellscafeintro}>
+                  {" A cinematic glimpse into wells cafe."}
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.unicoempirewrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/commercial/unico empire.jpg"
+                  className={styles.unicoempirevideo}
+                >
+                  <source
+                    src="https://res.cloudinary.com/dmhvi3mwp/video/upload/v1785416140/unico_empire_ku4wgi.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.unicoempireheading}>
+                  UNICO EMPIRE LIMITED
+                </div>
+                <div className={styles.unicoempireintro}>
+                  {" A cenimatic ads and showcase of Unico Empire "}
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.lilylightswrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/commercial/lily lights.jpg"
+                  className={styles.lilylightsvideo}
+                >
+                  <source
+                    src="https://res.cloudinary.com/dmhvi3mwp/video/upload/v1785416132/lily_lights_bg8szh.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.lilylightsheading}>
+                  LILY LIGHTJAY PRODUCTS
+                </div>
+                <div className={styles.lilylightsintro}>
+                  {
+                    " An exploration of interior architecture where every detail tells a story. "
+                  }
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.estefaniahomeswrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/commercial/estefania homes.jpg"
+                  className={styles.estefaniahomesvideo}
+                >
+                  <source
+                    src="https://res.cloudinary.com/dmhvi3mwp/video/upload/v1785247020/panama_ojg289.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.estefaniahomesheading}>
+                  {" "}
+                  ESTEFANIA LUXURY GROUP
+                </div>
+                <div className={styles.estefaniahomesintro}>
+                  {
+                    " A ahowcase of Etefania homes. Where modern luxury meets timeless elegance.  "
+                  }
+                </div>
+              </div>
+            </SwiperSlide>
+          </Swiper>
+        </div>
+        <div className={styles.fashionworks} id="fashion">
+          FASHION
+        </div>
+        <div>
+          <Swiper
+            modules={[Autoplay, Navigation, Pagination]}
+            navigation={{ clickable: true }}
+            pagination={{ clickable: true }}
+            autoplay={{ delay: 5000, disableOnInteraction: true }}
+            loop={true}
+            slidesperview={1}
+            spaceBetween={5}
+            className={styles.swiperwrapper}
+          >
+            <SwiperSlide>
+              <div className={styles.dionyxwrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/fashion/ladies.jpg"
+                  className={styles.dionyxvideo}
+                >
+                  <source
+                    src="https://2200qk4s21.ucarecd.net/c9e193ac-1061-4b80-aff5-0436c1d27a04/ladieshd.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.dionyxheading}>DIONYX GARMENTS</div>
+                <div className={styles.dionyxintro}>
+                  {
+                    "Where fashion meets confidence and every piece tells a story."
+                  }
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.greymenwrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/fashion/greymen.jpg"
+                  className={styles.greymenvideo}
+                >
+                  <source
+                    src="https://2200qk4s21.ucarecd.net/8f51c3bb-8215-4fd4-9a74-5e2db41929a6/55.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.greymenheading}>55GREYMEN</div>
+                <div className={styles.greymenintro}>
+                  {
+                    " A cenimatic ads 55Greymen, a classic fashion clothing brand where every stitch tells a story of power and precision. "
+                  }
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.dionyxwrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/fashion/foldingupdate.jpg"
+                  className={styles.dionyxvideo}
+                >
+                  <source
+                    src="https://2200qk4s21.ucarecd.net/8bbe785a-1a64-447c-a808-702688933022/foldingupdated.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.dionyxheading}>DIONYX GARMENTS</div>
+                <div className={styles.dionyxintro}>
+                  {
+                    " Elevated fashion. where every detail tells a story, a timeless design crafted for those who stand out. "
+                  }
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.dionyxwrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/fashion/indoor.jpg"
+                  className={styles.dionyxvideo}
+                >
+                  <source
+                    src="https://2200qk4s21.ucarecd.net/84385802-45d0-46ba-b9ca-b40d0e2f9efa/indoor.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.dionyxheading}> DIONYX GARMENTS</div>
+                <div className={styles.dionyxintro}>
+                  {
+                    " A ahowcase of our piece. crafting modern garments with a perfect blend of quality, sophistication, and style.  "
+                  }
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.didiwrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/fashion/didi.jpg"
+                  className={styles.didivideo}
+                >
+                  <source
+                    src="https://www.instagram.com/reel/DZozqDIIkxO/?igsh=MTI1MHZ1YThlc29u"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.didiheading}>DIDI COUTURE</div>
+                <div className={styles.didiintro}>
+                  {
+                    "A glimpse of didi couture. Fashion trend where style meets sophistication."
+                  }
+                </div>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide>
+              <div className={styles.dionyxwrapper}>
+                <video
+                  controls
+                  width="200"
+                  poster="/fashion/movingcar.jpg"
+                  className={styles.dionyxvideo}
+                >
+                  <source
+                    src="https://2200qk4s21.ucarecd.net/eef92e17-88a3-46bf-ba97-841288433994/movingcar.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div className={styles.dionyxheading}>DIONYX GARMENTS</div>
+                <div className={styles.dionyxintro}>
+                  {
+                    " Redefining elegance through timeless designs and exceptional craftmanship. "
+                  }
                 </div>
               </div>
             </SwiperSlide>
